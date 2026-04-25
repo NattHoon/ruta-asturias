@@ -1,0 +1,159 @@
+<!DOCTYPE html>
+<html lang="es">
+  <head>
+    <meta charset="UTF-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+    <title>Ruta Asturias | 6 dias</title>
+    <link rel="stylesheet" href="./styles.css" />
+  </head>
+  <body>
+    <div class="page-shell">
+      <aside class="sidebar">
+        <div class="brand-block">
+          <p class="eyebrow">Guia de viaje</p>
+          <h1>Asturias en 6 dias</h1>
+          <p class="intro">
+            Una ruta preparada para consultar cada jornada sin perder tiempos,
+            reservas, comidas y planes bonitos por el camino.
+          </p>
+        </div>
+
+        <section class="summary-panel">
+          <div>
+            <span class="summary-label">Inicio</span>
+            <strong>Sevilla</strong>
+          </div>
+          <div>
+            <span class="summary-label">Base 1</span>
+            <strong>Oviedo</strong>
+          </div>
+          <div>
+            <span class="summary-label">Base 2</span>
+            <strong>Cangas de Onis</strong>
+          </div>
+          <div>
+            <span class="summary-label">Formato</span>
+            <strong>Ruta tranquila</strong>
+          </div>
+        </section>
+
+        <nav class="day-nav" id="day-nav" aria-label="Dias de la ruta"></nav>
+
+        <section class="photo-help">
+          <h2>Fotos</h2>
+          <p>
+            Deja tus imagenes en <code>assets/photos/</code> y luego cambia las
+            rutas en <code>app.js</code>.
+          </p>
+          <p>
+            Tambien puedes duplicar una foto en varios dias si quieres reforzar
+            la misma zona.
+          </p>
+        </section>
+      </aside>
+
+      <main class="content">
+        <section class="hero-card">
+          <div class="hero-copy">
+            <p class="eyebrow">Mayo por Asturias</p>
+            <h2>Carretera, sidra, pueblos y mar</h2>
+            <p>
+              La idea es que la guia sirva de companera real durante el viaje:
+              horarios, aparcamientos, comidas apuntadas y un vistazo rapido a
+              cada dia.
+            </p>
+            <div class="hero-tags">
+              <span>6 dias</span>
+              <span>2 alojamientos</span>
+              <span>Ciudad + costa + interior</span>
+            </div>
+          </div>
+          <div class="hero-stats" id="hero-stats"></div>
+        </section>
+
+        <section class="days-grid" id="days-grid"></section>
+      </main>
+    </div>
+
+    <template id="day-template">
+      <article class="day-card" data-day-card>
+        <div class="day-card-header">
+          <div>
+            <p class="day-number"></p>
+            <h3 class="day-title"></h3>
+          </div>
+          <p class="day-route"></p>
+        </div>
+
+        <figure class="feature-media" data-feature-photo>
+          <div class="photo-frame feature-photo-frame">
+            <img class="feature-photo" alt="" loading="lazy" />
+            <div class="photo-placeholder">
+              <span>Espacio para foto</span>
+            </div>
+          </div>
+          <figcaption class="photo-caption"></figcaption>
+        </figure>
+
+        <div class="info-grid">
+          <section>
+            <h4>Horario</h4>
+            <ul class="timeline"></ul>
+          </section>
+
+          <section>
+            <h4>Imprescindibles</h4>
+            <ul class="highlights"></ul>
+          </section>
+        </div>
+
+        <figure class="feature-media" data-middle-photo>
+          <div class="photo-frame feature-photo-frame">
+            <img class="feature-photo" alt="" loading="lazy" />
+            <div class="photo-placeholder">
+              <span>Espacio para foto</span>
+            </div>
+          </div>
+          <figcaption class="photo-caption"></figcaption>
+        </figure>
+
+        <div class="info-grid">
+          <section>
+            <h4>Comidas y cenas</h4>
+            <ul class="food-list"></ul>
+          </section>
+
+          <section>
+            <h4>Notas utiles</h4>
+            <ul class="notes-list"></ul>
+          </section>
+        </div>
+
+        <section class="stay-panel">
+          <h4>Alojamiento</h4>
+          <div class="stay-layout">
+            <div class="photo-frame stay-photo-frame">
+              <img class="day-photo" alt="" loading="lazy" />
+              <div class="photo-placeholder">
+                <span>Espacio para foto</span>
+              </div>
+            </div>
+            <div class="stay-content"></div>
+          </div>
+        </section>
+
+        <figure class="feature-media bottom-media" data-bottom-photo>
+          <div class="photo-frame feature-photo-frame">
+            <img class="feature-photo" alt="" loading="lazy" />
+            <div class="photo-placeholder">
+              <span>Espacio para foto</span>
+            </div>
+          </div>
+          <figcaption class="photo-caption"></figcaption>
+        </figure>
+      </article>
+    </template>
+
+    <script src="./app.js"></script>
+  </body>
+</html>
