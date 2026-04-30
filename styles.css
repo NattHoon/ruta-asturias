@@ -74,14 +74,12 @@ img {
   color: rgba(255, 255, 255, 0.7);
 }
 
-.intro,
-.photo-help p {
+.intro {
   color: rgba(248, 245, 239, 0.78);
   line-height: 1.5;
 }
 
-.summary-panel,
-.photo-help {
+.summary-panel {
   margin-top: 26px;
   padding: 18px;
   border: 1px solid rgba(255, 255, 255, 0.1);
@@ -351,8 +349,7 @@ img {
 }
 
 .info-grid h4,
-.stay-panel h4,
-.photo-help h2 {
+.stay-panel h4 {
   margin: 0 0 14px;
   font-size: 0.95rem;
   text-transform: uppercase;

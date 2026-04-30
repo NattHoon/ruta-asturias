@@ -56,6 +56,7 @@ const trip = {
         "Aparcamiento gratis recomendado en El Campillin.",
         "Visita guiada de 10:45 a 12:45.",
         "Hay que estar 10 minutos antes en la Plaza de Alfonso II El Casto, junto a la estatua de La Regenta.",
+        "Comida reservada en Las Guelas a las 15:00",
         "Tarde de compras, paseo y merienda.",
         "Cena reservada a las 21:00."
       ],
